@@ -1,5 +1,8 @@
 # MediaPipe2Osc
 
+> [!IMPORTANT]
+> **This project has been superseded by [WebcamPoseToOsc](https://github.com/tommymitch/WebcamPoseToOsc)**, a new app that tracks hands, body and face and is simpler to build. It can send the same `/left` and `/right` messages, so existing patches should keep working. This repository is kept for reference.
+
 This repository contains MediaPipe2Osc, a modified version of Google's [MediaPipe](https://github.com/google/mediapipe) framework that sends motion tracking data as [Open Sound Control](https://en.wikipedia.org/wiki/Open_Sound_Control) (OSC) encoded datagram packets. This enables landmarks and other tracking information to be used within any OSC compatible environment (e.g. Max/MSP, Python, PD, C++, Processing, you name it, see the [oscexamples](oscexamples/) folder). 
 
 ![!Mediapipe2osc Max Example](docs/images/mediapipe2osc.gif)
